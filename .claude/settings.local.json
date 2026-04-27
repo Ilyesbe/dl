@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"C:/Users/Lenovo/anaconda3/envs/hands_on_dl/python.exe\" -m jupyter --version)"
+    ]
+  }
+}
